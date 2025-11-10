@@ -1,7 +1,3 @@
 <?php
-    function greet($name) {
-        return "Hola, " . $name . "!";
-    }
-
-    echo "Hola món!";
+    echo "Feo, això és PHP. Curs de pHp lleparoques.";
 ?>
